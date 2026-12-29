@@ -1,0 +1,99 @@
+GPU: NVIDIA GeForce RTX 3060 Laptop GPU
+Pytorch: 2.7.1+cu126
+Triton: 3.3.1
+
+number of token:1
+PyTorch: 91.044 us
+Triton:  38.783 us
+Fused:   31.684 us
+Speedup12: 2.348x
+Speedup23: 1.224x
+Speedup13: 2.873x
+Reduction13: 65.20%
+Reduction23: 18.30%
+Triton BW: 0.277 GB/s
+Fused BW:  0.283 GB/s
+
+number of token:8
+PyTorch: 105.959 us
+Triton:  39.158 us
+Fused:   31.556 us
+Speedup12: 2.706x
+Speedup23: 1.241x
+Speedup13: 3.358x
+Reduction13: 70.22%
+Reduction23: 19.41%
+Triton BW: 2.197 GB/s
+Fused BW:  2.272 GB/s
+
+number of token:32
+PyTorch: 76.982 us
+Triton:  36.059 us
+Fused:   32.293 us
+Speedup12: 2.135x
+Speedup23: 1.117x
+Speedup13: 2.384x
+Reduction13: 58.05%
+Reduction23: 10.44%
+Triton BW: 9.542 GB/s
+Fused BW:  8.879 GB/s
+
+number of token:128
+PyTorch: 73.498 us
+Triton:  39.021 us
+Fused:   32.358 us
+Speedup12: 1.884x
+Speedup23: 1.206x
+Speedup13: 2.271x
+Reduction13: 55.97%
+Reduction23: 17.07%
+Triton BW: 35.270 GB/s
+Fused BW:  35.443 GB/s
+
+number of token:512
+PyTorch: 91.658 us
+Triton:  39.315 us
+Fused:   32.520 us
+Speedup12: 2.331x
+Speedup23: 1.209x
+Speedup13: 2.819x
+Reduction13: 64.52%
+Reduction23: 17.28%
+Triton BW: 140.022 GB/s
+Fused BW:  141.068 GB/s
+
+number of token:1024
+PyTorch: 140.869 us
+Triton:  38.822 us
+Fused:   31.926 us
+Speedup12: 3.629x
+Speedup23: 1.216x
+Speedup13: 4.412x
+Reduction13: 77.34%
+Reduction23: 17.76%
+Triton BW: 283.604 GB/s
+Fused BW:  287.381 GB/s
+
+number of token:2048
+PyTorch: 273.936 us
+Triton:  63.646 us
+Fused:   49.508 us
+Speedup12: 4.304x
+Speedup23: 1.286x
+Speedup13: 5.533x
+Reduction13: 81.93%
+Reduction23: 22.21%
+Triton BW: 345.979 GB/s
+Fused BW:  370.646 GB/s
+
+number of token:4096
+PyTorch: 521.015 us
+Triton:  122.253 us
+Fused:   96.270 us
+Speedup12: 4.262x
+Speedup23: 1.270x
+Speedup13: 5.412x
+Reduction13: 81.52%
+Reduction23: 21.25%
+Triton BW: 360.238 GB/s
+Fused BW:  381.220 GB/s

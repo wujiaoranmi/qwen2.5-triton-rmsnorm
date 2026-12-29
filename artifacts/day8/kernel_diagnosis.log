@@ -1,0 +1,114 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+seq_len=8 seed=42，layer 从 0 开始
+layer=00 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=01 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=02 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=03 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=04 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=05 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=06 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=07 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=08 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=09 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=10 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=11 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=12 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=13 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.00024414062
+layer=14 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=15 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=16 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=17 S_diff=0 F_U_diff=0 U_R_diff=6 F_R_diff=6 U_bad=1 F_bad=1 max|F-R|=0.0078125
+  max|F-R| 位置（展平）4384，R=5.3164062 U=5.3242188 F=5.3242188
+layer=18 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=19 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=20 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=21 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=22 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=23 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+SUMMARY seq_len=8 layers=24 S_diff=0 F_U_diff=0 U_R_diff=9 F_R_diff=9 U_bad=1 F_bad=1
+  U_R_diff 首次出现于 layer=5
+  F_R_diff 首次出现于 layer=5
+  U_bad 首次出现于 layer=17
+  F_bad 首次出现于 layer=17
+原始模型 top1=271
+R vs 原始 top1=271 max_abs=0 RMSE=0 exact=True
+U vs 原始 top1=271 max_abs=0.026062012 RMSE=0.0061853649 exact=False
+F vs 原始 top1=271 max_abs=0.026062012 RMSE=0.0061853649 exact=False
+F vs U top1=271 max_abs=0 RMSE=0 exact=True
+存在超出第 5 天算子容差的元素，请定位首次超差的层。
+给定样本中，融合与未融合 Triton 的局部结果及末位 logits 均一致。
+
+seq_len=128 seed=42，layer 从 0 开始
+layer=00 S_diff=0 F_U_diff=0 U_R_diff=4 F_R_diff=4 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=01 S_diff=0 F_U_diff=0 U_R_diff=4 F_R_diff=4 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=02 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.00012207031
+layer=03 S_diff=0 F_U_diff=0 U_R_diff=2 F_R_diff=2 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=04 S_diff=0 F_U_diff=0 U_R_diff=3 F_R_diff=3 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=05 S_diff=0 F_U_diff=0 U_R_diff=5 F_R_diff=5 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=06 S_diff=0 F_U_diff=0 U_R_diff=5 F_R_diff=5 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=07 S_diff=0 F_U_diff=0 U_R_diff=6 F_R_diff=6 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=08 S_diff=0 F_U_diff=0 U_R_diff=4 F_R_diff=4 U_bad=0 F_bad=0 max|F-R|=0.00024414062
+layer=09 S_diff=0 F_U_diff=0 U_R_diff=2 F_R_diff=2 U_bad=0 F_bad=0 max|F-R|=0.00390625
+layer=10 S_diff=0 F_U_diff=0 U_R_diff=0 F_R_diff=0 U_bad=0 F_bad=0 max|F-R|=0
+layer=11 S_diff=0 F_U_diff=0 U_R_diff=3 F_R_diff=3 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=12 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.00012207031
+layer=13 S_diff=0 F_U_diff=0 U_R_diff=3 F_R_diff=3 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=14 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.00024414062
+layer=15 S_diff=0 F_U_diff=0 U_R_diff=5 F_R_diff=5 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=16 S_diff=0 F_U_diff=0 U_R_diff=5 F_R_diff=5 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=17 S_diff=0 F_U_diff=0 U_R_diff=2 F_R_diff=2 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=18 S_diff=0 F_U_diff=0 U_R_diff=4 F_R_diff=4 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=19 S_diff=0 F_U_diff=0 U_R_diff=1 F_R_diff=1 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=20 S_diff=0 F_U_diff=0 U_R_diff=4 F_R_diff=4 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=21 S_diff=0 F_U_diff=0 U_R_diff=6 F_R_diff=6 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=22 S_diff=0 F_U_diff=0 U_R_diff=6 F_R_diff=6 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=23 S_diff=0 F_U_diff=0 U_R_diff=5 F_R_diff=5 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+SUMMARY seq_len=128 layers=24 S_diff=0 F_U_diff=0 U_R_diff=82 F_R_diff=82 U_bad=0 F_bad=0
+  U_R_diff 首次出现于 layer=0
+  F_R_diff 首次出现于 layer=0
+原始模型 top1=13
+R vs 原始 top1=13 max_abs=0 RMSE=0 exact=True
+U vs 原始 top1=13 max_abs=0.021484375 RMSE=0.0041040657 exact=False
+F vs 原始 top1=13 max_abs=0.021484375 RMSE=0.0041040657 exact=False
+F vs U top1=13 max_abs=0 RMSE=0 exact=True
+给定样本中，融合与未融合 Triton 的局部结果及末位 logits 均一致。
+
+seq_len=512 seed=42，layer 从 0 开始
+layer=00 S_diff=0 F_U_diff=0 U_R_diff=10 F_R_diff=10 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=01 S_diff=0 F_U_diff=0 U_R_diff=17 F_R_diff=17 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=02 S_diff=0 F_U_diff=0 U_R_diff=9 F_R_diff=9 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=03 S_diff=0 F_U_diff=0 U_R_diff=9 F_R_diff=9 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=04 S_diff=0 F_U_diff=0 U_R_diff=8 F_R_diff=8 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=05 S_diff=0 F_U_diff=0 U_R_diff=14 F_R_diff=14 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=06 S_diff=0 F_U_diff=0 U_R_diff=8 F_R_diff=8 U_bad=0 F_bad=0 max|F-R|=0.00048828125
+layer=07 S_diff=0 F_U_diff=0 U_R_diff=23 F_R_diff=23 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=08 S_diff=0 F_U_diff=0 U_R_diff=14 F_R_diff=14 U_bad=0 F_bad=0 max|F-R|=0.00390625
+layer=09 S_diff=0 F_U_diff=0 U_R_diff=24 F_R_diff=24 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=10 S_diff=0 F_U_diff=0 U_R_diff=17 F_R_diff=17 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=11 S_diff=0 F_U_diff=0 U_R_diff=21 F_R_diff=21 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=12 S_diff=0 F_U_diff=0 U_R_diff=14 F_R_diff=14 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=13 S_diff=0 F_U_diff=0 U_R_diff=21 F_R_diff=21 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=14 S_diff=0 F_U_diff=0 U_R_diff=20 F_R_diff=20 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=15 S_diff=0 F_U_diff=0 U_R_diff=9 F_R_diff=9 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=16 S_diff=0 F_U_diff=0 U_R_diff=27 F_R_diff=27 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=17 S_diff=0 F_U_diff=0 U_R_diff=12 F_R_diff=12 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=18 S_diff=0 F_U_diff=0 U_R_diff=17 F_R_diff=17 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=19 S_diff=0 F_U_diff=0 U_R_diff=18 F_R_diff=18 U_bad=0 F_bad=0 max|F-R|=0.0009765625
+layer=20 S_diff=0 F_U_diff=0 U_R_diff=24 F_R_diff=24 U_bad=1 F_bad=1 max|F-R|=0.0078125
+  max|F-R| 位置（展平）149186，R=6.3632812 U=6.3554688 F=6.3554688
+layer=21 S_diff=0 F_U_diff=0 U_R_diff=27 F_R_diff=27 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=22 S_diff=0 F_U_diff=0 U_R_diff=14 F_R_diff=14 U_bad=0 F_bad=0 max|F-R|=0.001953125
+layer=23 S_diff=0 F_U_diff=0 U_R_diff=33 F_R_diff=33 U_bad=0 F_bad=0 max|F-R|=0.001953125
+SUMMARY seq_len=512 layers=24 S_diff=0 F_U_diff=0 U_R_diff=410 F_R_diff=410 U_bad=1 F_bad=1
+  U_R_diff 首次出现于 layer=0
+  F_R_diff 首次出现于 layer=0
+  U_bad 首次出现于 layer=20
+  F_bad 首次出现于 layer=20
+原始模型 top1=13
+R vs 原始 top1=13 max_abs=0 RMSE=0 exact=True
+U vs 原始 top1=13 max_abs=0.016601562 RMSE=0.0046849428 exact=False
+F vs 原始 top1=13 max_abs=0.016601562 RMSE=0.0046849428 exact=False
+F vs U top1=13 max_abs=0 RMSE=0 exact=True
+存在超出第 5 天算子容差的元素，请定位首次超差的层。
+给定样本中，融合与未融合 Triton 的局部结果及末位 logits 均一致。

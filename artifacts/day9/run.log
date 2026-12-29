@@ -1,0 +1,26 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+GPU NVIDIA GeForce RTX 3060 Laptop GPU torch 2.7.1+cu126 CUDA 12.6 triton 3.3.1 transformers 4.51.3
+model Qwen/Qwen2.5-0.5B-Instruct dtype=FP16 batch=1 seed= 42
+
+seq_len=128，每个版本预热 2 次，Decode 32 步
+  第 1 轮完成，顺序 hf / unfused / fused
+  第 2 轮完成，顺序 hf / fused / unfused
+  第 3 轮完成，顺序 unfused / hf / fused
+  第 4 轮完成，顺序 unfused / fused / hf
+  第 5 轮完成，顺序 fused / hf / unfused
+  第 6 轮完成，顺序 fused / unfused / hf
+
+seq_len=512，每个版本预热 2 次，Decode 32 步
+  第 1 轮完成，顺序 hf / unfused / fused
+  第 2 轮完成，顺序 hf / fused / unfused
+  第 3 轮完成，顺序 unfused / hf / fused
+  第 4 轮完成，顺序 unfused / fused / hf
+  第 5 轮完成，顺序 fused / hf / unfused
+  第 6 轮完成，顺序 fused / unfused / hf
+128 prefill_ms      HF=23.4006 U=22.4422 F=22.2207 HF/F=1.053x U/F=1.010x  F 快于 U 的轮次 3/6
+128 decode_ms_step  HF=19.4171 U=19.1665 F=18.5864 HF/F=1.045x U/F=1.031x  F 快于 U 的轮次 6/6
+128 total_ms        HF=644.8505 U=635.6440 F=617.6119 HF/F=1.044x U/F=1.029x  F 快于 U 的轮次 6/6
+512 prefill_ms      HF=55.3119 U=52.9942 F=52.9447 HF/F=1.045x U/F=1.001x  F 快于 U 的轮次 4/6
+512 decode_ms_step  HF=19.0040 U=18.7405 F=18.4566 HF/F=1.030x U/F=1.015x  F 快于 U 的轮次 3/6
+512 total_ms        HF=663.4131 U=652.7051 F=643.4481 HF/F=1.031x U/F=1.014x  F 快于 U 的轮次 3/6
+已写入 artifacts/day9，共 36 条计时记录。

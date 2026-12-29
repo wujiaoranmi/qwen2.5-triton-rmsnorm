@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Development
+.vscode/
+.idea/
+drafts/
+
+# Model and tensor files
+*.pt
+*.pth
+*.safetensors
+
+# Profiler traces
+trace*.json
+
+# Temporary files
+*.tmp

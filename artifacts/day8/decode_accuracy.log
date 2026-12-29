@@ -1,0 +1,147 @@
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+
+decode stage
+prefill logits: max=0.02148438, mean=0.00317749, rmse=0.00410407
+  reference=3.20507812, actual=3.22656250, relative=0.6703%, mismatch=88.5090%
+decode 1 logits: max=0.02734375, mean=0.00769346, rmse=0.00848948
+  reference=3.11718750, actual=3.14453125, relative=0.8772%, mismatch=98.3256%
+decode 2 logits: max=0.02734375, mean=0.00841539, rmse=0.00918572
+  reference=4.81640625, actual=4.84375000, relative=0.5677%, mismatch=98.3704%
+decode 3 logits: max=0.02050781, mean=0.00305243, rmse=0.00384448
+  reference=0.57714844, actual=0.55664062, relative=3.5533%, mismatch=86.8958%
+decode 4 logits: max=0.02108765, mean=0.00364763, rmse=0.00457594
+  reference=0.06488037, actual=0.04379272, relative=32.5024%, mismatch=90.5644%
+decode 5 logits: max=0.02734375, mean=0.00457942, rmse=0.00564826
+  reference=-1.67187500, actual=-1.64453125, relative=1.6355%, mismatch=93.2511%
+decode 6 logits: max=0.01953125, mean=0.00325927, rmse=0.00410735
+  reference=-0.91601562, actual=-0.89648438, relative=2.1322%, mismatch=89.5542%
+decode 7 logits: max=0.02783203, mean=0.00685521, rmse=0.00784714
+  reference=0.91943359, actual=0.94726562, relative=3.0271%, mismatch=95.7805%
+decode 8 logits: max=0.02539062, mean=0.00460925, rmse=0.00585236
+  reference=-1.65136719, actual=-1.67675781, relative=1.5376%, mismatch=93.0504%
+decode 9 logits: max=0.02343750, mean=0.00377965, rmse=0.00473100
+  reference=-5.14062500, actual=-5.16406250, relative=0.4559%, mismatch=90.8514%
+decode 10 logits: max=0.01953125, mean=0.00415709, rmse=0.00517286
+  reference=3.92968750, actual=3.91015625, relative=0.4970%, mismatch=92.8042%
+decode 11 logits: max=0.02148438, mean=0.00326532, rmse=0.00408049
+  reference=1.02441406, actual=1.04589844, relative=2.0972%, mismatch=89.3646%
+decode 12 logits: max=0.02307129, mean=0.00376773, rmse=0.00475227
+  reference=0.18347168, actual=0.20654297, relative=12.5749%, mismatch=91.6188%
+decode 13 logits: max=0.02343750, mean=0.00371941, rmse=0.00466861
+  reference=-3.95312500, actual=-3.92968750, relative=0.5929%, mismatch=90.7185%
+decode 14 logits: max=0.02343750, mean=0.00413217, rmse=0.00515068
+  reference=10.12500000, actual=10.10156250, relative=0.2315%, mismatch=93.2123%
+decode 15 logits: max=0.02441406, mean=0.00362560, rmse=0.00462432
+  reference=0.75146484, actual=0.72705078, relative=3.2489%, mismatch=89.8872%
+decode 16 logits: max=0.03125000, mean=0.00612153, rmse=0.00741457
+  reference=4.23437500, actual=4.26562500, relative=0.7380%, mismatch=95.3605%
+decode 17 logits: max=0.02343750, mean=0.00400945, rmse=0.00506461
+  reference=6.27734375, actual=6.25390625, relative=0.3734%, mismatch=90.9969%
+decode 18 logits: max=0.02148438, mean=0.00373788, rmse=0.00474436
+  reference=-1.20019531, actual=-1.17871094, relative=1.7901%, mismatch=91.8815%
+decode 19 logits: max=0.02832031, mean=0.00492476, rmse=0.00597186
+  reference=1.61718750, actual=1.64550781, relative=1.7512%, mismatch=92.7015%
+decode 20 logits: max=0.02929688, mean=0.00711867, rmse=0.00829398
+  reference=3.31250000, actual=3.28320312, relative=0.8844%, mismatch=96.8072%
+decode 21 logits: max=0.02441406, mean=0.00530033, rmse=0.00631240
+  reference=-1.39355469, actual=-1.36914062, relative=1.7519%, mismatch=94.4799%
+decode 22 logits: max=0.02148438, mean=0.00375628, rmse=0.00477723
+  reference=1.11425781, actual=1.13574219, relative=1.9281%, mismatch=91.6333%
+decode 23 logits: max=0.03417969, mean=0.00682325, rmse=0.00808995
+  reference=-1.24902344, actual=-1.28320312, relative=2.7365%, mismatch=94.9703%
+decode 24 logits: max=0.02734375, mean=0.00544328, rmse=0.00662646
+  reference=4.14062500, actual=4.16796875, relative=0.6604%, mismatch=94.3937%
+decode 25 logits: max=0.02423096, mean=0.00405002, rmse=0.00521538
+  reference=0.10260010, actual=0.12683105, relative=23.6169%, mismatch=88.4741%
+decode 26 logits: max=0.02539062, mean=0.00413324, rmse=0.00518841
+  reference=3.02148438, actual=3.04687500, relative=0.8403%, mismatch=92.3481%
+decode 27 logits: max=0.02539062, mean=0.00490496, rmse=0.00607198
+  reference=2.29492188, actual=2.32031250, relative=1.1064%, mismatch=92.5265%
+decode 28 logits: max=0.03125000, mean=0.00555829, rmse=0.00672309
+  reference=4.08203125, actual=4.05078125, relative=0.7656%, mismatch=95.0565%
+decode 29 logits: max=0.02636719, mean=0.00762214, rmse=0.00866002
+  reference=-1.00878906, actual=-0.98242188, relative=2.6137%, mismatch=96.2774%
+decode 30 logits: max=0.02929688, mean=0.00515393, rmse=0.00630571
+  reference=2.34375000, actual=2.31445312, relative=1.2500%, mismatch=94.2410%
+decode 31 logits: max=0.02233887, mean=0.00518128, rmse=0.00613239
+  reference=-0.05267334, actual=-0.03033447, relative=42.4102%, mismatch=94.6859%
+decode 32 logits: max=0.02636719, mean=0.00417390, rmse=0.00531765
+  reference=-0.75585938, actual=-0.78222656, relative=3.4884%, mismatch=92.5758%
+Decode步数: 32
+Token一致次数: 32
+Token一致率: 100.00%
+Token不一致的位置: []
+.
+decode stage
+prefill logits: max=0.01660156, mean=0.00386646, rmse=0.00468494
+  reference=0.54296875, actual=0.55957031, relative=3.0576%, mismatch=92.1836%
+decode 1 logits: max=0.02209473, mean=0.00628753, rmse=0.00698329
+  reference=0.13830566, actual=0.11621094, relative=15.9753%, mismatch=97.5950%
+decode 2 logits: max=0.01757812, mean=0.00312800, rmse=0.00391446
+  reference=3.09960938, actual=3.08203125, relative=0.5671%, mismatch=88.6117%
+decode 3 logits: max=0.02343750, mean=0.00461851, rmse=0.00556445
+  reference=6.26953125, actual=6.29296875, relative=0.3738%, mismatch=94.8031%
+decode 4 logits: max=0.01660156, mean=0.00270381, rmse=0.00339544
+  reference=1.34375000, actual=1.36035156, relative=1.2355%, mismatch=90.4657%
+decode 5 logits: max=0.01562500, mean=0.00285935, rmse=0.00367384
+  reference=5.30078125, actual=5.28515625, relative=0.2948%, mismatch=88.0272%
+decode 6 logits: max=0.02441406, mean=0.00516084, rmse=0.00605851
+  reference=-1.76855469, actual=-1.79296875, relative=1.3805%, mismatch=95.8608%
+decode 7 logits: max=0.01757812, mean=0.00349570, rmse=0.00432140
+  reference=2.44140625, actual=2.42382812, relative=0.7200%, mismatch=92.6397%
+decode 8 logits: max=0.02343750, mean=0.00316383, rmse=0.00405313
+  reference=3.14453125, actual=3.16796875, relative=0.7453%, mismatch=92.2138%
+decode 9 logits: max=0.02260971, mean=0.00663658, rmse=0.00748173
+  reference=0.02827454, actual=0.00566483, relative=79.9649%, mismatch=97.5463%
+decode 10 logits: max=0.01855469, mean=0.00403426, rmse=0.00476980
+  reference=-0.85009766, actual=-0.86865234, relative=2.1827%, mismatch=94.1561%
+decode 11 logits: max=0.01953125, mean=0.00411561, rmse=0.00489414
+  reference=1.47265625, actual=1.45312500, relative=1.3263%, mismatch=94.9729%
+decode 12 logits: max=0.02343750, mean=0.00304410, rmse=0.00391890
+  reference=5.92578125, actual=5.94921875, relative=0.3955%, mismatch=89.7016%
+decode 13 logits: max=0.02856445, mean=0.00622750, rmse=0.00730742
+  reference=0.37597656, actual=0.34741211, relative=7.5974%, mismatch=96.3978%
+decode 14 logits: max=0.01757812, mean=0.00278315, rmse=0.00360461
+  reference=2.48437500, actual=2.46679688, relative=0.7075%, mismatch=87.0880%
+decode 15 logits: max=0.01983643, mean=0.00336047, rmse=0.00426106
+  reference=-0.12225342, actual=-0.14208984, relative=16.2257%, mismatch=91.4688%
+decode 16 logits: max=0.02441406, mean=0.00430891, rmse=0.00536483
+  reference=-0.78320312, actual=-0.80761719, relative=3.1172%, mismatch=93.5604%
+decode 17 logits: max=0.02148438, mean=0.00295373, rmse=0.00374428
+  reference=3.05468750, actual=3.03320312, relative=0.7033%, mismatch=90.7185%
+decode 18 logits: max=0.01911926, mean=0.00318186, rmse=0.00406677
+  reference=0.00913239, actual=-0.00998688, relative=209.3567%, mismatch=91.1825%
+decode 19 logits: max=0.01757812, mean=0.00311004, rmse=0.00393186
+  reference=2.83984375, actual=2.82226562, relative=0.6190%, mismatch=91.4332%
+decode 20 logits: max=0.01440430, mean=0.00258301, rmse=0.00326389
+  reference=0.17724609, actual=0.16284180, relative=8.1267%, mismatch=89.4804%
+decode 21 logits: max=0.01855469, mean=0.00355345, rmse=0.00436507
+  reference=1.81445312, actual=1.79589844, relative=1.0226%, mismatch=92.7996%
+decode 22 logits: max=0.01855469, mean=0.00352647, rmse=0.00437760
+  reference=1.59570312, actual=1.57714844, relative=1.1628%, mismatch=93.1767%
+decode 23 logits: max=0.01660156, mean=0.00295904, rmse=0.00377780
+  reference=-1.10156250, actual=-1.11816406, relative=1.5071%, mismatch=90.9870%
+decode 24 logits: max=0.02868652, mean=0.00691333, rmse=0.00800386
+  reference=-0.25903320, actual=-0.23034668, relative=11.0745%, mismatch=96.7539%
+decode 25 logits: max=0.01757812, mean=0.00312898, rmse=0.00401534
+  reference=3.16015625, actual=3.17773438, relative=0.5562%, mismatch=89.7273%
+decode 26 logits: max=0.01953125, mean=0.00323879, rmse=0.00411347
+  reference=2.98828125, actual=3.00781250, relative=0.6536%, mismatch=91.9552%
+decode 27 logits: max=0.02929688, mean=0.00684918, rmse=0.00786054
+  reference=3.47851562, actual=3.44921875, relative=0.8422%, mismatch=97.4779%
+decode 28 logits: max=0.02856445, mean=0.00503795, rmse=0.00630048
+  reference=-0.32910156, actual=-0.30053711, relative=8.6795%, mismatch=94.9630%
+decode 29 logits: max=0.01953125, mean=0.00325971, rmse=0.00409538
+  reference=2.94726562, actual=2.96679688, relative=0.6627%, mismatch=91.8762%
+decode 30 logits: max=0.01757812, mean=0.00314828, rmse=0.00396493
+  reference=2.79687500, actual=2.77929688, relative=0.6285%, mismatch=92.0276%
+decode 31 logits: max=0.02343750, mean=0.00343751, rmse=0.00432160
+  reference=2.13085938, actual=2.10742188, relative=1.0999%, mismatch=92.1026%
+decode 32 logits: max=0.02148438, mean=0.00464260, rmse=0.00570428
+  reference=0.82763672, actual=0.80615234, relative=2.5959%, mismatch=94.8110%
+Decode步数: 32
+Token一致次数: 32
+Token一致率: 100.00%
+Token不一致的位置: []
+.
+2 passed in 6.69s
